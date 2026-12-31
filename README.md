@@ -15,12 +15,11 @@ Finds GST input tax credit that a business could lose, and explains why. It comp
 
 <a href="https://github.com/jithesh-88/ledgermatch"><img alt="LedgerMatch results for one month, with sample data" src="https://raw.githubusercontent.com/jithesh-88/ledgermatch/main/docs/results.png" width="100%"></a>
 
-## More projects
+## Another project
 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [E-kart Grocery Store](https://github.com/jithesh-88/E-kart-Grocery-Store) | Inventory and orders for a grocery store (team project) | Java, Spring Boot, MySQL |
-| [Birthday Reminder](https://github.com/jithesh-88/birthday-reminder-app) | A shared birthday board with a map and a countdown | Python, Flask, SQLAlchemy |
 
 ## Problem solving
 
